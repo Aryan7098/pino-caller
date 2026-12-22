@@ -1,6 +1,6 @@
 import {test, type TestContext} from 'node:test'
 import pino from 'pino'
-import * as through2 from 'through2'
+import through2 = require('through2')
 import pinoCaller from '../'
 
 test('pino caller works with sourcemaps (typescript)', function (t: TestContext) {
