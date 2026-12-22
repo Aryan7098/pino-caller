@@ -4,7 +4,12 @@ const path = require('node:path')
 const { test } = require('node:test')
 const pino = require('pino')
 const pinoDebug = require('pino-debug')
-const through2 = require('through2')
+// through2 v5 no longer exports the factory as module.exports itself;
+// support both the default export and the named export
+const through2Module = require('through2')
+const through2 = typeof through2Module === 'function'
+  ? through2Module
+  : through2Module.default || through2Module.through2
 const pinoCaller = require('../')
 
 test('pino caller works', function (t) {
