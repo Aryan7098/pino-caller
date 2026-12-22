@@ -19,6 +19,7 @@
     }
   },
   "devDependencies": {
+    "@types/node": "^24.0.0",
     "@types/pino": "^7.0.4",
     "@types/through2": "^5.0.0",
     "c8": "^10.1.3",
