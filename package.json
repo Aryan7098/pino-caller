@@ -32,6 +32,9 @@
     "tsd": "^0.33.0",
     "typescript": "~6.0.2"
   },
+  "overrides": {
+    "eslint": "$eslint"
+  },
   "engines": {
     "node": ">6.0.0"
   },
